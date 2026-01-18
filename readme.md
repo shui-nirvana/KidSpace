@@ -1,0 +1,39 @@
+- Node/npm：已安装（Node v25.2.1、npm 11.6.2），满足 RN 开发模式需求
+- Git：已安装（2.48.1），可用于依赖及脚本
+- JDK 17：已安装（Temurin 17），符合 Android Gradle Plugin 要求；需检查 JAVA_HOME 和 IDE 使用版本
+- Android SDK Platform-Tools（adb）：已安装；需在新开的 cmd 终端中验证 PATH 是否生效
+- Android Studio：安装程序已下载并启动，但需要管理员确认安装完成；当前状态未确认是否已安装
+- RN 前端依赖：已执行一次 npm install；但更新了 Metro/Babel 的配置与 devDependencies，需再执行 npm install 同步最新依赖
+- 模拟器（AVD）：尚未创建，需要在 Android Studio 内新建
+
+- Android Studio（IDE、SDK 管理与 AVD 模拟器）
+  - 打开安装程序完成安装（需要管理员确认）
+  - 启动后进入 SDK Manager 安装：
+    - Android 13/14 SDK Platform（API 33/34）
+    - Android Emulator
+    - Platform-Tools（adb）
+    - 对应 Build-Tools
+- JDK 17 的环境变量（用户级）
+  - 设置 JAVA_HOME 指向 JDK 17 安装目录
+  - 在 PATH 中添加 %JAVA_HOME%\bin
+- adb 的 PATH 生效验证
+  - 使用新的命令提示符（cmd）运行 adb version
+    检查与修复步骤（使用命令提示符 cmd）
+
+- 打开 cmd（避免 PowerShell 权限问题）
+- 验证工具
+  - node -v、npm -v、git --version
+  - javac -version（若失败，设置 JAVA_HOME 并新开终端）
+  - adb version（若失败，新开终端或确认 PATH 中有 platform-tools）
+- 安装与配置
+  - 运行 Android Studio 安装程序并完成安装
+  - 通过 Android Studio 的 SDK Manager 安装模拟器与 SDK 组件
+- 项目依赖安装
+  - cd e:\project\KidSpace
+  - npm install（同步新增的 @react-native/babel-preset、@react-native/metro-config 等）
+- 创建模拟器（Android Studio）
+  - AVD Manager → Create Virtual Device → 选择 Pixel/Google APIs x86_64 → Android 13/14
+- 运行与调试
+  - 使用 Android Studio 直接 Run 项目（已集成 react.gradle，会构建并打包 RN 资源）
+  - 首次进入应用后按提示授权悬浮窗、使用情况访问、辅助功能服务
+  - 主页点击“打开React Native界面”进入 RN 页面

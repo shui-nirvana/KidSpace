@@ -1,0 +1,19 @@
+{
+  "name": "kidspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "react-native start",
+    "bundle:android": "react-native bundle --platform android --dev true --minify false --entry-file js/index.js --bundle-output app/src/main/assets/index.android.bundle --assets-dest app/src/main/res/"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-webview": "13.8.0"
+  },
+  "devDependencies": {
+    "@react-native/babel-preset": "^0.83.1",
+    "@react-native/metro-config": "^0.83.1",
+    "metro-config": "^0.80.12"
+  }
+}

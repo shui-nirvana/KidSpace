@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">KidSpace</string>
+    <string name="accessibility_service_description">KidSpace拦截不允许的应用</string>
+    <string name="mode_free">免费版</string>
+    <string name="mode_paid">收费版</string>
+    <string name="whitelist_mode">白名单模式</string>
+    <string name="blacklist_mode">黑名单模式</string>
+    <string name="grant_accessibility">请开启辅助功能服务</string>
+    <string name="grant_overlay">请授予显示悬浮窗权限</string>
+    <string name="open_safe_web">打开安全网页</string>
+    <string name="open_rn_ui">打开React Native界面</string>
+</resources>
